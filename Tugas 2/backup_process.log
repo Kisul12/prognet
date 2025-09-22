@@ -1,0 +1,35 @@
+=== Log Backup App Dimulai - Mon Sep 22 10:49:55 ULAT 2025 ===
+Mengompresi: app.log
+Mengompresi: backup_process.log
+File ZIP dibuat: backup_logs.zip dengan 2 file.
+compress selesai. Durasi: 14 ms
+Mengompresi: app.log
+Mengompresi: backup_process.log
+File ZIP dibuat: backup_logs.zip dengan 2 file.
+compress selesai. Durasi: 1 ms
+Mengompresi: app.log
+Mengompresi: backup_process.log
+File ZIP dibuat: backup_logs.zip dengan 2 file.
+compress selesai. Durasi: 1 ms
+Direktori ekstraksi 'extracted_logs' dibuat.
+Mengekstrak: app.log
+Mengekstrak: backup_process.log
+Dekompresi selesai. File diekstrak ke: extracted_logs
+decompress selesai. Durasi: 15 ms
+Mengompresi: app.log
+Mengompresi: backup_process.log
+File ZIP dibuat: backup_logs.zip dengan 2 file.
+compress selesai. Durasi: 1 ms
+Mengekstrak: app.log
+Mengekstrak: backup_process.log
+Dekompresi selesai. File diekstrak ke: extracted_logs
+decompress selesai. Durasi: 15 ms
+Mengompresi: app.log
+Mengompresi: backup_process.log
+File ZIP dibuat: backup_logs.zip dengan 2 file.
+compress selesai. Durasi: 1 ms
+Mengompresi: app.log
+Mengompresi: backup_process.log
+File ZIP dibuat: backup_logs.zip dengan 2 file.
+compress selesai. Durasi: 8 ms
+Program dihentikan.
